@@ -1,0 +1,2 @@
+# NofrillsQuotation
+LATEST
